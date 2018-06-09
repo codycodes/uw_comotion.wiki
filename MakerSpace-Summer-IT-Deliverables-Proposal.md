@@ -22,6 +22,12 @@
 
 ## Milestones
 
+These are the list of milestones we hope to accomplish over the span of the two or so months we'll have to rollout at the MakerSpace.
+
+### API
+
 # TODO:
+- [ ] Plot milestones for API
 - [ ] Create documentation
+- [ ] Research API solutions
 - [ ] Paragraph or two if you need it
