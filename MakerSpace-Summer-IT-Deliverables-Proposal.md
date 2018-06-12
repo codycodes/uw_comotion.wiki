@@ -1,11 +1,4 @@
-### Ground rules, how we're going to get this done.
-* Keep these in mind:
-* Ensure a small scope
-  * Limited people, money
-* Summer 2018
-  * Cody + Chuan 20 hrs/week
-* Grant + Aaron + Ramon
-  * 10 hrs
+# Summer 2018 MakerSpace IT Deliverables
 
 ## Big ideas
 
@@ -19,9 +12,16 @@
 * Get lasercutter job stats
 * Provided UW stats
 
+
+
+### Constraints
+
+We have in total about 30 hours per week (20 hrs for cody and chuan + 10 hours for grant ramon and aaron) for two months, which is `30 * 8 = 240 hours`. Realistically **let's assume we have `100` hours to work with** (anything else is bonus). We also must work to create a small scope with limited budget resources available.
+
+
 ### Deliverables
 
-Safety is paramount students who use the MakerSpace at the University of Washington. Being able to verify that they took safety training will ensure that students meet a minimum requirement of understanding MakerSpace safety before being able to use the space.
+Safety is paramount for students who use the CoMotion MakerSpace at the University of Washington. Being able to verify that a student took safety training will ensure they meet a minimum requirement of understanding MakerSpace safety before being able to use the space.
 
 The process is as follows:
 
@@ -51,19 +51,26 @@ These are the list of milestones we hope to accomplish over the span of the two 
 ### Web server
 - [ ] [Constraints UW says we should look at]( http://bit.ly/2y65cfZ)
   * number of website visitors
+    * Varies but probably no less than 10 and no more than 1,000 requests per day (for now)
   * type of visitors (UW vs non-UW)
+    * Both
   * technical knowledge of visitors
+    * Prospective or current MakerSpace users mainly comprising of UW students
   * platform used by visitors (Windows vs. Macintosh)
+    * This will be web-based and platform-agnostic
   * ability to pre-install root cert beforehand
   * volume of SSL connections
   * cost of supporting visitors
   * cost of purchasing a certificate
+    * We can use EFF's certbot to install a free HTTPS certificate. See [certbot](http://bit.ly/2y8xtTg)
 
 ### Questions
 
 - [ ] How do we add users to groups (programmatically/manually)?
   * TODO: Document this process
 - [ ] Do we want to redirect users who aren't in the "took safety quiz" group to a link where they can take the quiz?
+
+
 
 # TODO:
 - [ ] Plot milestones for API access
