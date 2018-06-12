@@ -19,18 +19,38 @@
 We have in total about 30 hours per week (20 hrs for cody and chuan + 10 hours for grant ramon and aaron) for two months, which is `30 * 8 = 240 hours`. Realistically **let's assume we have `100` hours to work with** (anything else is bonus). We also must work to create a small scope with limited budget resources available.
 
 
-### Deliverables
+### Proposed Deliverables
+
+#### Check if user passed safety quiz on MakerSpace entry
 
 Safety is paramount for students who use the CoMotion MakerSpace at the University of Washington. Being able to verify that a student took safety training will ensure they meet a minimum requirement of understanding MakerSpace safety before being able to use the space.
 
 The process is as follows:
 
-User is able to input their husky ID or potentially their net ID to a computer which then queries a UW Group for membership in the "took safety quiz" group. If user is in group they are able to use MakerSpace, and if they aren't they cannot use the MakerSpace until they do.
+1. User is able to input their husky ID or potentially their net ID to a computer
+2. computer then queries a UW Group for membership in the `took_safety_quiz` group
+3. If user is in the `took_safety_quiz` group, they are able to use MakerSpace. Some signal lets front desk know they are allowed in.
+4. If they aren't then they cannot use the MakerSpace until they are in the group. Some signal lets front desk know they are unable to come in at this time.
 
 
 ## Milestones
 
 These are the list of milestones we hope to accomplish over the span of the two or so months we'll have to develop and deploy these changes at the MakerSpace.
+
+- [ ] Documentation
+- [ ] API
+- [ ] Web Server
+
+
+### Documentation
+
+#### Questions
+
+- [ ] How do we add users to groups (programmatically/manually)?
+  * TODO: Document this process
+- [ ] Do we want to redirect users who aren't in the "took safety quiz" group to a link where they can take the quiz?
+
+
 
 ### API
 
@@ -63,14 +83,6 @@ These are the list of milestones we hope to accomplish over the span of the two 
   * cost of supporting visitors
   * cost of purchasing a certificate
     * We can use EFF's certbot to install a free HTTPS certificate. See [certbot](http://bit.ly/2y8xtTg)
-
-### Questions
-
-- [ ] How do we add users to groups (programmatically/manually)?
-  * TODO: Document this process
-- [ ] Do we want to redirect users who aren't in the "took safety quiz" group to a link where they can take the quiz?
-
-
 
 # TODO:
 - [ ] Plot milestones for API access
