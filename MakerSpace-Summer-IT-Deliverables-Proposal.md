@@ -44,11 +44,22 @@ These are the list of milestones we hope to accomplish over the span of the two 
 
 ### Documentation
 
-#### Questions
+####  Questions
 
 - [ ] How do we add users to groups (programmatically/manually)?
   * TODO: Document this process
 - [ ] Do we want to redirect users who aren't in the "took safety quiz" group to a link where they can take the quiz?
+
+
+#### Annual Cost for 2018 - 2019
+
+* API - free
+* Certificate - free
+* domain - free
+- [ ] web server
+  * Azure
+  * AWS
+
 
 
 
