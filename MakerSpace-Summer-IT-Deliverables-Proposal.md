@@ -103,6 +103,9 @@ These are the list of milestones we hope to accomplish over the span of the two 
   * cost of supporting visitors
   * cost of purchasing a certificate
     * We can use EFF's certbot to install a free HTTPS certificate. See [certbot](http://bit.ly/2y8xtTg)
+- [ ] Decide on a page structure to use (e.g. makerspace.comotion.uw.edu/check_in)
+- [ ] Develop an interface which students can use to verify their `passed_safety_quiz` status
+  - [ ] Add authentication to access the portal (login)
 
 ## Upcoming TODO:
 - [x] Plot milestones for API access
