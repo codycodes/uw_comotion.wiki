@@ -27,11 +27,18 @@ Safety is paramount for students who use the CoMotion MakerSpace at the Universi
 
 The process is as follows:
 
-1. User is able to input their husky ID or potentially their net ID to a computer
-2. computer then queries a UW Group for membership in the `took_safety_quiz` group
-3. If user is in the `took_safety_quiz` group, they are able to use MakerSpace. Some signal lets front desk know they are allowed in.
+##### General overview
+
+1. User is able to input their cardID or potentially their netID to a computer
+2. computer then queries a UW Group for membership in the `passed_safety_quiz` group
+3. If user is in the `passed_safety_quiz` group, they are able to use MakerSpace. Some signal lets front desk know they are allowed in.
 4. If they aren't then they cannot use the MakerSpace until they are in the group. Some signal lets front desk know they are unable to come in at this time.
 
+##### Technical overview
+
+1. input `cardid`, get `netid` back  (PWS API)
+2. Input `netid` and check whether in the group  ( `passed_safety_quiz` or `took_safety_quiz`) (PWS API)
+3. give a `netid` and group name, to add the member into that group  (Groups API)
 
 ## Milestones
 
@@ -103,3 +110,9 @@ These are the list of milestones we hope to accomplish over the span of the two 
   * Come up with questions
   * Research API solutions
 - [ ] Create timeline
+- [ ] Come up with more ideas
+
+## Future Ideas:
+
+Later I'd love to be able to create and automate the Google Sheets to UW Groups process
+As well as automate the processing of the docusign by using their API
