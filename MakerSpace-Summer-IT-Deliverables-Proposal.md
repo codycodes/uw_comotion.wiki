@@ -48,19 +48,19 @@ These are the list of milestones we hope to accomplish over the span of the two 
 
 - [ ] How do we add users to groups (programmatically/manually)?
   * TODO: Document this process
-- [ ] Do we want to redirect users who aren't in the "took safety quiz" group to a link where they can take the quiz?
+- [ ] Do we want to redirect users who aren't in the `took safety quiz` group to a link where they can take the quiz?
+- [ ] How can we track how much users are actually using the equipment when their request hits our server?
 
 
 #### Annual Cost for 2018 - 2019
 
 * API - free
-* Certificate - free
+* Certificate to connect to UW - free
+* Certificate to connect to server - \*free(depends on using EFF Certbot or buying one)
 * domain - free
 - [ ] web server
   * Azure
   * AWS
-
-
 
 
 ### API
@@ -77,7 +77,9 @@ These are the list of milestones we hope to accomplish over the span of the two 
           - [ ] [obtain a cert](http://bit.ly/2y4ld6d)
       * **UWCA certificates are necessary for some server-to-server applications.**
         *  for authenticating to a UW web service (e.g. student web service or person web service
-- [ ]
+- [ ] certificate testing
+    * using existing infrastructure (e.g. Ramon's code)
+    * cloud server
 
 ### Web server
 - [ ] [Constraints UW says we should look at]( http://bit.ly/2y65cfZ)
@@ -95,9 +97,9 @@ These are the list of milestones we hope to accomplish over the span of the two 
   * cost of purchasing a certificate
     * We can use EFF's certbot to install a free HTTPS certificate. See [certbot](http://bit.ly/2y8xtTg)
 
-# TODO:
-- [ ] Plot milestones for API access
-- [ ] Create documentation
-- [ ] Research API solutions
-- [ ] Paragraph or two if you need it
-- [ ] Make questions
+## Upcoming TODO:
+- [x] Plot milestones for API access
+- [ ] Create documentation requirements
+  * Come up with questions
+  * Research API solutions
+- [ ] Create timeline
