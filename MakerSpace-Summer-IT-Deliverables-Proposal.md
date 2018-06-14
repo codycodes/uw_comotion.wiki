@@ -125,9 +125,10 @@ These are the list of milestones we hope to accomplish over the span of the two 
 
 * Getting metrics for how often students come into the makerspace
   1. we should track people's each visit,
-  2. what he/she did, like the access to laser cutter machine? or using share space pc, or submit a 3d print log, 
+  2. what he/she did, like the access to laser cutter machine? or using share space pc, or submit a 3d print log,
   3. what time they come in, when in a quarter.
   4. how long each time.
 * Later I'd love to be able to create and automate the Google Sheets to UW Groups process
+* Potentially asking students what they want to use when they're coming to the MakerSpace
 * As well as automate the processing of the docusign by using their API
 * Research API solutions for potentially creating our own API python wrapper for this purpose.
