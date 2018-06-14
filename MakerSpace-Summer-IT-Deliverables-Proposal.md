@@ -116,7 +116,6 @@ These are the list of milestones we hope to accomplish over the span of the two 
       * Kiosk to take the quiz next to login station
 - [ ] Create documentation requirements
   * Come up with questions
-
 - [ ] Create timeline
 - [ ] Come up with more ideas
 - [ ] TODO: API cost estimation using Azure "lambda functions" instead
@@ -124,6 +123,7 @@ These are the list of milestones we hope to accomplish over the span of the two 
 
 ## Future Ideas:
 
-Later I'd love to be able to create and automate the Google Sheets to UW Groups process
-As well as automate the processing of the docusign by using their API
-Research API solutions for potentially creating our own API python wrapper for this purpose.
+* Getting metrics for how often students come into the makerspace
+* Later I'd love to be able to create and automate the Google Sheets to UW Groups process
+* As well as automate the processing of the docusign by using their API
+* Research API solutions for potentially creating our own API python wrapper for this purpose.
