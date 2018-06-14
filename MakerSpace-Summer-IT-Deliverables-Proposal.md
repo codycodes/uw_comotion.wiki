@@ -13,7 +13,6 @@
 * Provided UW stats
 
 
-
 ### Constraints
 
 We have in total about 30 hours per week (20 hrs for cody and chuan + 10 hours for grant ramon and aaron) for two months, which is `30 * 8 = 240 hours`. Realistically **let's assume we have `100` hours to work with** (anything else is bonus). We also must work to create a small scope with limited budget resources available.
@@ -65,14 +64,15 @@ These are the list of milestones we hope to accomplish over the span of the two 
 * Certificate to connect to UW - free
 * Certificate to connect to server - \*free(depends on using EFF Certbot or buying one)
 * domain - free
-- [ ] web server
+- [x] web server
   * Azure
-  * AWS
-
+    * Two options which can be viewed at http://bit.ly/2JJeboF:
+      1. option 1 is the first one and has 32GB HDD
+      2. option 2 is the second one and has 128GB SSD (lowest storage option for SSD)
 
 ### API
 
-- [x] Request subdomain
+- [ ] Request subdomain to associate with Azure server IP
   * http://bit.ly/2JHIpJ0
 - [ ] Decide if we need InCommon or UWCA certificate
   - [ ] Request a certificate (see below info)
@@ -106,16 +106,24 @@ These are the list of milestones we hope to accomplish over the span of the two 
 - [ ] Decide on a page structure to use (e.g. makerspace.comotion.uw.edu/check_in)
 - [ ] Develop an interface which students can use to verify their `passed_safety_quiz` status
   - [ ] Add authentication to access the portal (login)
+    * Check out user experience
 
 ## Upcoming TODO:
 - [x] Plot milestones for API access
+- [ ] User experience for logging into the login station
+  * What happens when you aren't in `passed_safety_quiz` group
+    * QR code and a bitly link with quiz
+      * Kiosk to take the quiz next to login station
 - [ ] Create documentation requirements
   * Come up with questions
-  * Research API solutions
+
 - [ ] Create timeline
 - [ ] Come up with more ideas
+- [ ] TODO: API cost estimation using Azure "lambda functions" instead
+- [ ] Research AWS solutions and cost
 
 ## Future Ideas:
 
 Later I'd love to be able to create and automate the Google Sheets to UW Groups process
 As well as automate the processing of the docusign by using their API
+Research API solutions for potentially creating our own API python wrapper for this purpose.
