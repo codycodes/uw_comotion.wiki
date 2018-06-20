@@ -48,6 +48,14 @@ These are the list of milestones we hope to accomplish over the span of the two 
 - [ ] Web Server
 
 
+1. Have Chue help or get permission make an Azure account
+2. Create an Azure VM
+3. Apply for a UW certification
+4. Create a static IP for the VM
+5. Register VM with domain makerspace.comotion.uw.edu
+6. Test deployment of code!
+
+
 ### Documentation
 
 ####  Questions
