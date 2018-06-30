@@ -28,25 +28,18 @@ The process is as follows:
 
 ##### General overview
 
-1. User is able to swipe their card or potentially their netID to a computer
-2. computer then queries a UW Group for membership in the `passed_safety_quiz` , and `sign_user_agreement` group
-3. If the user is in both groups, he/she is able to use MakerSpace. Some signal lets front desk know they are allowed in.
+1. User is able to input their cardID or potentially their netID to a computer
+2. computer then queries a UW Group for membership in the `passed_safety_quiz` group
+3. If user is in the `passed_safety_quiz` group, they are able to use MakerSpace. Some signal lets front desk know they are allowed in.
 4. If they aren't then they cannot use the MakerSpace until they are in the group. Some signal lets front desk know they are unable to come in at this time.
-5. The computer will show the reason why they are not allowed, with certain nice UI design to encourage to do so.
 
 ##### Technical overview
 
-Client side:
-  On the front desk computer:
-    1. Get the User card ID -> Server -> Result (`pass` or `need to sign agreement` or `Fail` (Didn't pass the quiz))
-  On Google Sheet (Agreement and Quiz)
-    Integrate with the Server. 
-    New Input -> Server -> Add new member into the group
+###### UW PWS API Integration
 
-Server Side functions which needed to be implemented:
-  1. input `cardid`, (get the card `regID` back and then call API), get `netid` back  (PWS API) **Private Function**
-  2. Input `netid` and check whether in the group  ( `passed_safety_quiz` or `took_safety_quiz`) (Group API) **Allow private key access**
-  3. give a `netid` and group name, to add the member into that group  (Groups API) **Allow private key access**
+1. input `cardid`, get `netid` back  (PWS API)
+2. Input `netid` and check whether in the group  ( `passed_safety_quiz` or `took_safety_quiz`) (PWS API)
+3. give a `netid` and group name, to add the member into that group  (Groups API)
 
 ## Milestones
 
@@ -56,24 +49,25 @@ These are the list of milestones we hope to accomplish over the span of the two 
 - [ ] API
 - [ ] Web Server
 
+###### Cloud Server
 
-1. Have Chue help or get permission make an Azure account
-2. Create an Azure VM
-3. Apply for a UW certification
-4. Create a static IP for the VM
-5. Register VM with domain makerspace.comotion.uw.edu
-6. Test deployment of code!
+1. Create an account for MakerSpace on Azure.
+2. Setup IAM policies for devs and other users.
+3. Create a server w/ASP.net * Must have static IP
 
+###### UW API Access
+
+1. Apply for a UW subdomain http://makerspace.comotion.uw.edu
+2. Get certificate
+3. Test code directly from server
 
 ### Documentation
 
 ####  Questions
 
 - [ ] How do we add users to groups (programmatically/manually)?
-       Mkspace0 account would have the access to creat sub_groups and makerspace staff would have the access to add members manually. 
   * TODO: Document this process
 - [ ] Do we want to redirect users who aren't in the `took safety quiz` group to a link where they can take the quiz?
-      Show the info about the when is the Safety Training sessions. 
 - [ ] How can we track how much users are actually using the equipment when their request hits our server?
 
 
@@ -81,7 +75,7 @@ These are the list of milestones we hope to accomplish over the span of the two 
 
 * API - free
 * Certificate to connect to UW - free
-* Certificate to connect to server - \*free (depends on using EFF Certbot or buying one)
+* Certificate to connect to server - \*free(depends on using EFF Certbot or buying one)
 * domain - free
 - [x] web server
   * Azure
@@ -137,7 +131,7 @@ These are the list of milestones we hope to accomplish over the span of the two 
   * Come up with questions
 - [ ] Create timeline
 - [ ] Come up with more ideas
-- [ ] TODO: API cost estimation using Azure "lambda functions" instead and how?
+- [ ] TODO: API cost estimation using Azure "lambda functions" instead
 - [ ] Research AWS solutions and cost
 
 ## Future Ideas:
