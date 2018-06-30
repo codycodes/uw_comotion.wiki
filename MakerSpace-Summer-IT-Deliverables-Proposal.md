@@ -45,13 +45,14 @@ The process is as follows:
 
 These are the list of milestones we hope to accomplish over the span of the two or so months we'll have to develop and deploy these changes at the MakerSpace.
 
-- [ ] Documentation
 - [ ] API
 - [ ] Web Server
+- [ ] Documentation
 
 ###### Cloud Server
 
-1. Create an account for MakerSpace on Azure.
+1. [x] Create an account for MakerSpace on Azure.
+  * https://portal.azure.com/
 2. Setup IAM policies for devs and other users.
 3. Create a server w/ASP.net * Must have static IP
 
