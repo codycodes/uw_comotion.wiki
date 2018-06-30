@@ -53,7 +53,10 @@ These are the list of milestones we hope to accomplish over the span of the two 
 
 1. [x] Create an account for MakerSpace on Azure.
   * https://portal.azure.com/
+
 2. Setup IAM policies for devs and other users.
+  *
+
 3. Create a server w/ASP.net * Must have static IP
 
 ###### UW API Access
@@ -134,6 +137,8 @@ These are the list of milestones we hope to accomplish over the span of the two 
 - [ ] Come up with more ideas
 - [ ] TODO: API cost estimation using Azure "lambda functions" instead
 - [ ] Research AWS solutions and cost
+- [ ] Using High Availability for Azure?
+- [ ] (Viewing/Managing costs using Cloudyn)[https://azure.cloudyn.com/web-app2/#/azure-registration/tenant/created]
 
 ## Future Ideas:
 
