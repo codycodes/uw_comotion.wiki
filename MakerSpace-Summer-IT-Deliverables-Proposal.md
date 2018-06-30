@@ -151,3 +151,7 @@ These are the list of milestones we hope to accomplish over the span of the two 
 * Potentially asking students what they want to use when they're coming to the MakerSpace
 * As well as automate the processing of the docusign by using their API
 * Research API solutions for potentially creating our own API python wrapper for this purpose.
+
+## Securing access
+
+* http://bit.ly/2yX892T
