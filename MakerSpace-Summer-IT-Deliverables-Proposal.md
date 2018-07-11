@@ -89,9 +89,9 @@ These are the list of milestones we hope to accomplish over the span of the two 
 
 ### API
 
-- [ ] Request subdomain to associate with Azure server IP
+- [x] Request subdomain to associate with Azure server IP
   * http://bit.ly/2JHIpJ0
-- [ ] Decide if we need InCommon or UWCA certificate
+- [x] Decide if we need InCommon or UWCA certificate
   - [ ] Request a certificate (see below info)
     * http://bit.ly/2Jvvf5H
     * Certificate Service allows University of Washington DNS domain contacts to request and manage certificates for their web servers and applications.
@@ -106,6 +106,19 @@ These are the list of milestones we hope to accomplish over the span of the two 
     * cloud server
 
 ### Web server
+
+
+#### Ops Setup
+- [x] Run IIS on Azure VM
+- [ ] Get ASP.net pages working on the VM
+- [ ] Testing and figuring out security for code & to server
+- [ ] Look @ cost of purchasing a certificate
+  - [ ] See if we can use EFF's certbot to install a free HTTPS certificate. See [certbot](http://bit.ly/2y8xtTg)
+- [ ] Testing speed to see if it really works
+
+
+
+#### General Development
 - [ ] [Constraints UW says we should look at]( http://bit.ly/2y65cfZ)
   * number of website visitors
     * Varies but probably no less than 10 and no more than 1,000 requests per day (for now)
@@ -118,8 +131,7 @@ These are the list of milestones we hope to accomplish over the span of the two 
   * ability to pre-install root cert beforehand
   * volume of SSL connections
   * cost of supporting visitors
-  * cost of purchasing a certificate
-    * We can use EFF's certbot to install a free HTTPS certificate. See [certbot](http://bit.ly/2y8xtTg)
+
 - [ ] Decide on a page structure to use (e.g. makerspace.comotion.uw.edu/check_in)
 - [ ] Develop an interface which students can use to verify their `passed_safety_quiz` status
   - [ ] Add authentication to access the portal (login)
@@ -138,10 +150,11 @@ These are the list of milestones we hope to accomplish over the span of the two 
 - [ ] TODO: API cost estimation using Azure "lambda functions" instead
 - [ ] Research AWS solutions and cost
 - [ ] Using High Availability for Azure?
-- [ ] (Viewing/Managing costs using Cloudyn)[https://azure.cloudyn.com/web-app2/#/azure-registration/tenant/created]
+- [ ] (Viewing/Managing costs using Cloudyn)[https://azure.cloudyn.com/web-app2/#/azure-registration/tenant/createde]
 
 ## Future Ideas:
 
+* Being able to get the photo of the person when they're checking in at the front desk for verification
 * Getting metrics for how often students come into the makerspace
   1. we should track people's each visit,
   2. what he/she did, like the access to laser cutter machine? or using share space pc, or submit a 3d print log,
