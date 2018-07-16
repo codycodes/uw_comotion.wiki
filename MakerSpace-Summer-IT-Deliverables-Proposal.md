@@ -1,5 +1,9 @@
 # Summer 2018 MakerSpace IT Deliverables
 
+
+## Makerspace Access Control System, or *MACS*
+**The purpose of the application is to ensure that patrons of the makerspace are authorized to access the space upon entry, as well as its equipment.This results in increased safety and accountability while at CoMotion MakerSpace. And it can and hopes to be further developed to allow more features.**
+
 ## Big ideas
 
 1. Safety Training
