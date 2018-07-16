@@ -4,6 +4,11 @@
 ## Makerspace Access Control System, or *MACS*
 **The purpose of the application is to ensure that patrons of the makerspace are authorized to access the space upon entry, as well as its equipment.This results in increased safety and accountability while at CoMotion MakerSpace. And it can and hopes to be further developed to allow more features.**
 
+To accomplish our goal of authorizing user's at the MakerSpace, we are hosting a web server on Microsoft Azure with ASP.net pages that interfaces with UW's PWS API and UW Groups.
+1. When a user comes into the MakerSpace, they will be required to check-in at a kiosk at the front desk. They will input their NetID login and then be authenticated via our server.
+2. The authorization process occurs when a user's status is checked in the corresponding UW Group. We use a safety quiz to ensure students know the safety requirements when using the space. So if the user is in the `passed_safety_quiz` UW group they will be able to use the space.
+3. When using equipment in the MakerSpace a similar process occurs. The process will be the same as checking for a correct UW NetID and then seeing if the user's access to the corresponding UW Group (e.g. is this NetID in the UW Group `lasercutter`?)
+
 ## Big ideas
 
 1. Safety Training
